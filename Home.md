@@ -6,4 +6,4 @@
 
 # Testing
 
-To test results, run MPITest.py file with argument type described above. Then, use vimdiff to compare these two output files.
+To test results, run MPITest.py file with argument type described above. It prints result to the console whether true or false.
