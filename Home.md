@@ -1,8 +1,10 @@
 # Description
 
-This project is implementation of one of the most frequent algorithms used for word occurrences in a given speech/text.
+This project is implementation of one of the most frequent algorithms used for word occurrences in a given speech/text in simplest manner using Open MPI.
 
 # Implementation
+
+Project is implemented in C.
 
 # Input/Output Format
 
