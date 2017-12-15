@@ -1,6 +1,6 @@
 # Description
 
-This project is implementation of one of the most frequent algorithms used for word occurrences in a given speech/text in simplest manner using Open MPI.
+This project is implementation of one of the most frequent algorithms (MapReduce) used for word occurrences in a given speech/text in simplest manner using Open MPI. Open MPI is used because MapReduce is mainly works on Distributed Systems.
 
 # Implementation
 
