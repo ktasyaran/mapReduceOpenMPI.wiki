@@ -1,10 +1,12 @@
 # Description
 
+This project is implementation of one of the most frequent algorithms used for word occurrences in a given speech/text.
+
 # Implementation
 
 # Input/Output Format
 
-Input file is tokenized version of text file. Output file consists of word and its corresponding occurrence in each line in lexicographical order.
+Input file is tokenized version of text file (No punctuation mark and all letters are lowercase). Output file consists of word and its corresponding occurrence in each line in lexicographical order.
 
 Example commands (Both compile and run):
 
