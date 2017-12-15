@@ -9,12 +9,14 @@ Input file is tokenized version of text file. Output file consists of word and i
 Example commands (Both compile and run):
 
 Compile:
+
 mpicc code.c -o executable_name
 
 Run:
-mpirun -np 3 ./output_name tokenized_speech output_file
 
-mpirun --oversubscribe -np 7 ./output_name tokenized_speech output_file (Sometimes it may be required)
+mpirun -np 3 ./executable_name tokenized_speech output_file
+
+mpirun --oversubscribe -np 7 ./executable_name tokenized_speech output_file (Sometimes it may be required)
 
 # Testing
 
