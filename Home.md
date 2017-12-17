@@ -20,7 +20,7 @@ Run:
 
 mpirun -np 3 ./executable_name tokenized_speech output_file
 
-mpirun --oversubscribe -np 7 ./executable_name tokenized_speech output_file (Sometimes it may be required)
+mpirun --oversubscribe (If number of processors exceeds 4) -np 7 ./executable_name tokenized_speech output_file 
 
 # Testing
 
